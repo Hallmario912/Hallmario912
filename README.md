@@ -1,55 +1,61 @@
-Hi, I’m Mario Hall 👋🏾
+# Hi, I'm Mario Hall 👋🏾
 
-I’m focused on Azure cloud administration and engineering, with hands-on experience deploying, securing, automating, and troubleshooting cloud infrastructure.
+I'm focused on Azure cloud administration and engineering, with hands-on experience designing, deploying, securing, automating, and troubleshooting cloud infrastructure.
 
-My portfolio documents real-world scenarios through practical labs, covering architectural decisions, deployment challenges, incident investigation, security validation, and cost optimization.
+My portfolio features independently designed cloud architectures built around simulated business requirements and real-world operational challenges. I use Terraform and Bicep to translate architectural decisions into deployable infrastructure.
 
-🏆 Certifications
+## 🏗️ Architecture & Engineering
 
-* Microsoft Certified: Azure Fundamentals (AZ-900)
-* CompTIA Security+ (SY0-701)
-* Microsoft Azure Administrator (AZ-104) — In Progress
+My projects demonstrate the complete infrastructure engineering lifecycle, including:
 
-🛠️ Technical Skills
+- Architectural design and technology selection
+- Infrastructure as Code (IaC) and automation
+- Network segmentation and least-privilege security
+- High availability and disaster recovery
+- Deployment testing and operational validation
+- Root cause analysis and incident remediation
+- FinOps analysis and resource optimization
+- Technical documentation and operational runbooks
 
-Category	Technologies
-Cloud Platforms	Microsoft Azure
-Infrastructure as Code	Terraform, Bicep
-Automation	PowerShell, Azure CLI, GitHub Actions
-Networking	VNets, NSGs, VPN Gateway, NAT Gateway, Load Balancer, Application Gateway
-Security	Azure Firewall Premium, WAF, Microsoft Sentinel, Key Vault
-Identity & Access	Microsoft Entra ID, RBAC, Conditional Access, MFA
-Compute	Virtual Machines, VM Scale Sets, Azure Virtual Desktop
-Storage & Databases	Azure Blob Storage, Azure Files, Azure SQL Database
-Monitoring	Azure Monitor, Log Analytics, KQL
-Business Continuity	Azure Backup, Azure Site Recovery
-FinOps	Cost estimation, resource optimization, lifecycle management
+## 🏆 Certifications
 
-📂 Project Portfolio
+- Microsoft Certified: Azure Fundamentals (AZ-900)
+- CompTIA Security+ (SY0-701)
+- Microsoft Azure Administrator (AZ-104) — In Progress
 
-23 Azure projects spanning cloud infrastructure, networking, cybersecurity, identity management, and infrastructure automation.
+## 🛠️ Technical Skills
 
-My projects emphasize:
+| Category | Technologies |
+|---|---|
+| Cloud Platform | Microsoft Azure |
+| Infrastructure as Code | Terraform, Bicep |
+| Automation | PowerShell, Azure CLI, GitHub Actions |
+| Networking | VNets, NSGs, VPN Gateway, NAT Gateway, Load Balancer, Application Gateway |
+| Security | Azure Firewall Premium, WAF, Microsoft Sentinel, Key Vault |
+| Identity & Access | Microsoft Entra ID, RBAC, Conditional Access, MFA |
+| Compute | Virtual Machines, VM Scale Sets, Azure Virtual Desktop |
+| Storage & Databases | Azure Blob Storage, Azure Files, Azure SQL Database |
+| Monitoring | Azure Monitor, Log Analytics, KQL |
+| Business Continuity | Azure Backup, Azure Site Recovery |
+| FinOps | Cost estimation, resource optimization, lifecycle management |
 
-* Infrastructure deployment and automation
-* Root cause analysis and troubleshooting
-* Least-privilege access and security enforcement
-* Operational testing and validation
-* Incident investigation and remediation
-* Cost management and resource cleanup
-* Technical documentation and operational runbooks
+## 📂 Project Portfolio
 
-📚 Currently Learning
+23 Azure projects covering cloud infrastructure, networking, security, identity management, and automation.
 
-* Microsoft Azure Administrator (AZ-104)
-* Advanced infrastructure automation
-* Hybrid cloud architecture
+Each project emphasizes reproducible deployments, architectural decision-making, documented troubleshooting, and measurable validation.
 
-🤝🏾 Let’s Connect
+## 📚 Currently Learning
 
-📍 Tampa, Florida
+- Microsoft Azure Administrator (AZ-104)
+- Advanced infrastructure automation
+- Hybrid cloud architecture
+
+## 🤝🏾 Let's Connect
+
+📍 Tampa, Florida  
 💼 Open to Azure Administrator and Cloud Engineer opportunities.
 
-⸻
+---
 
-Explore my featured projects in the pinned repositories below.
+**Explore my featured projects in the pinned repositories below.**
